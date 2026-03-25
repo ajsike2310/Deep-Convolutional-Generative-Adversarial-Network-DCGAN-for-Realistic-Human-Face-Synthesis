@@ -1,0 +1,14 @@
+__pycache__/
+dataset/
+models/
+outputs/
+outputs_mock/
+.ipynb_checkpoints/
+.DS_Store
+*.pth
+*.png
+*.jpg
+*.jpeg
+.venv/
+node_modules/
+.env
